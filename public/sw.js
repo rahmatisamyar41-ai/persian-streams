@@ -1,4 +1,4 @@
-const CACHE = "psdl-v74-google-review-preview";
+const CACHE = "psdl-v75-20270101-logo-order";
 const DATA = "psdl-data-v1";
 const IMAGES = "psdl-images-v1";
 const SHELL = [

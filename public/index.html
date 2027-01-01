@@ -132,9 +132,9 @@ a,button{transition:background-color .18s,box-shadow .18s,color .18s,filter .18s
 .fl{width:66px;height:66px;border-radius:14px;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgba(50,106,246,.3)}
 .fx{flex:1;min-width:0}.ft1{font-weight:700;line-height:1.55}.ft2{font-size:.78rem;color:var(--mute);margin:2px 0 8px}
 .tgb{display:inline-flex;align-items:center;gap:6px;background:var(--grad);color:var(--accInk);font-weight:800;border-radius:99px;padding:6px 14px;font-size:.88rem}.tgb svg{width:18px;height:18px}
-@media (max-width:380px){.pg{gap:12px 8px}.fl{width:54px;height:54px}.dh{padding-top:84px}.dp{width:96px}}
+@media (max-width:380px){.pg{gap:12px 8px}.fl{width:38px;height:38px}.dh{padding-top:84px}.dp{width:96px}}
 
-/* review fixes: real-link cards, button rows, offline notice */
+/* card fixes: real-link cards, button rows, offline notice */
 .cl{display:block;color:inherit;text-decoration:none;cursor:pointer;border-radius:10px}.cl:focus-visible .pw{box-shadow:0 0 0 2px var(--acc2)}
 .hb{width:32px;height:32px}
 .eh{width:100%;text-align:start;color:inherit;font:inherit}.et{display:block;flex:1;min-width:0}.etn{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.86rem;line-height:1.3}.et .es{display:block}
@@ -152,7 +152,7 @@ html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:72px}
 body{min-height:100vh;background:radial-gradient(900px 440px at 88% -12%,rgba(196,122,67,.14),transparent 68%),radial-gradient(740px 400px at -12% 18%,rgba(45,105,109,.13),transparent 70%),var(--bg);color:var(--ink);padding-bottom:calc(94px + env(safe-area-inset-bottom));overflow-x:hidden}
 main{width:100%;max-width:1220px;margin:0 auto;padding:0 18px}
 #top{position:sticky;top:0;z-index:15;display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1220px;margin:0 auto;padding:10px 18px;background:rgba(9,10,13,.96);border:0;border-bottom:1px solid var(--line);box-shadow:0 8px 26px rgba(0,0,0,.16)}
-.brand{gap:10px}.lg{width:38px;height:38px;border-radius:12px;box-shadow:0 0 0 1px rgba(231,173,104,.24)}
+.brand{gap:7px}.lg{width:27px;height:27px;border-radius:8px;box-shadow:0 0 0 1px rgba(231,173,104,.24)}
 .bn{font-size:1.04rem;letter-spacing:.1px;color:var(--ink)}.bn b{color:var(--acc);}
 #nav{position:fixed;z-index:25;inset:auto 14px calc(10px + env(safe-area-inset-bottom));transform:none;display:flex;width:auto;max-width:560px;margin:0 auto;padding:5px;border:1px solid rgba(255,255,255,.12);border-radius:24px;background:rgba(17,20,25,.97);box-shadow:0 14px 40px rgba(0,0,0,.48)}
 #nav .lens{display:none}#nav a{position:relative;display:flex;flex:1;flex-direction:column;align-items:center;gap:2px;padding:8px 3px 7px;border-radius:17px;color:var(--mute);font-size:.7rem;text-decoration:none;transition:background .2s,color .2s}
@@ -199,7 +199,7 @@ a,button{transition:color .18s,background-color .18s,border-color .18s,box-shado
 .dh{position:relative;z-index:2;display:flex;align-items:flex-end;gap:17px;padding:clamp(248px,67vw,425px) 18px 12px;text-align:start}
 .dp{width:min(31vw,158px);max-width:158px;aspect-ratio:2/3;object-fit:cover;flex:none;border-radius:13px;border:1px solid rgba(255,255,255,.2);box-shadow:0 18px 40px rgba(0,0,0,.55)}
 .dt{flex:1;min-width:0}.dt h1{margin:0 0 8px;font-size:clamp(1.12rem,4.2vw,1.7rem);line-height:1.35;font-weight:800;text-shadow:0 2px 12px rgba(0,0,0,.55)}.dt .mt{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px;font-size:.78rem;color:var(--mute)}.dt .pill{font-size:.75rem}
-.rates{display:flex;align-items:center;gap:16px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:none}.rate{display:flex;align-items:center;gap:6px;flex:none;font-size:.78rem}.rate i{padding:3px 6px;border-radius:5px;background:#222b31;color:#fff;font-size:.66rem;font-style:normal;font-weight:900;direction:ltr}.r-imdb i{background:#f5c518;color:#111}.r-rt i{background:#c83c2e}.r-tmdb i{background:#143f46;color:#75e2c8}.rate img{width:auto;height:17px;max-width:66px;object-fit:contain}.rate b{direction:ltr;font-size:.82rem}
+.rates{display:flex;align-items:center;gap:16px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:none}.rate{display:flex;align-items:center;gap:6px;flex:none;font-size:.78rem}.rate i{padding:3px 6px;border-radius:5px;background:#222b31;color:#fff;font-size:.66rem;font-style:normal;font-weight:900;direction:ltr}.r-imdb i{background:#f5c518;color:#111}.r-rt i{background:#c83c2e}.r-tmdb i{background:#143f46;color:#75e2c8}.rate img{width:auto;height:12px;max-width:46px;object-fit:contain}.rate b{direction:ltr;font-size:.82rem}
 .acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 6px}.acts .btn.alt{min-height:44px;background:rgba(255,255,255,.045);border:1px solid var(--line);box-shadow:none}.acts .btn.go{flex:1;min-width:135px}.acts .btn.trl{min-height:38px;padding:6px 12px;margin-top:8px}
 .tabs2{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 12px;border-bottom:1px solid var(--line);scroll-margin-top:72px}.tabs2 button{padding:12px;border:0;border-bottom:2px solid transparent;background:none;color:var(--mute);font:inherit;font-weight:700}.tabs2 button.on{border-bottom-color:var(--acc);color:var(--ink)}
 .desc{margin:8px 0 2px;color:#d0d1d2;font-size:.9rem;line-height:1.9;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.desc.open{display:block}.link{display:inline-block;margin:5px 0;color:var(--acc);font-size:.82rem}
@@ -213,7 +213,7 @@ a,button{transition:color .18s,background-color .18s,border-color .18s,box-shado
 .tl,.cal,.rkr{display:flex;align-items:center;gap:10px;margin-bottom:8px;padding:10px 12px;border:1px solid var(--line);border-radius:13px;background:var(--s1);color:inherit;text-decoration:none}.tl{justify-content:space-between}.tl svg{color:var(--acc)}.cal img,.cal .ph{width:44px;height:64px;flex:none;border-radius:8px;object-fit:cover}.cx{display:flex;flex:1;flex-direction:column;min-width:0}.cx b{font-size:.85rem}.cd{display:flex;flex-direction:column;text-align:end;font-size:.78rem}.cd b{color:var(--gold)}.cd span{color:var(--mute);font-size:.7rem}
 .retry{display:block;width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--s1);color:var(--acc);font-size:.86rem}.toast{position:fixed;z-index:60;bottom:calc(82px + env(safe-area-inset-bottom));left:50%;max-width:calc(100% - 32px);transform:translateX(-50%);padding:10px 16px;border:1px solid var(--line);border-radius:99px;background:#1a1d22;color:var(--ink);box-shadow:0 12px 30px rgba(0,0,0,.4);font-size:.84rem;white-space:nowrap}
 .ov{position:fixed;z-index:50;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:12px;background:rgba(0,0,0,.72)}.sh{width:100%;max-width:650px;max-height:85vh;overflow:auto;margin:0 auto calc(4px + env(safe-area-inset-bottom));padding:16px;border:1px solid var(--line);border-radius:20px;background:#15191f;box-shadow:0 18px 55px rgba(0,0,0,.55)}.shh{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-weight:800}.so{display:flex;align-items:center;gap:12px;width:100%;margin-bottom:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--s2);color:var(--ink);font-size:.92rem;text-align:start;text-decoration:none}.so svg{color:var(--acc)}.tv{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#000}.tv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.tvd{max-width:760px}.off{position:fixed;z-index:70;top:calc(env(safe-area-inset-top) + 6px);inset-inline:12px;max-width:520px;margin:0 auto;padding:7px 12px;border:1px solid rgba(231,173,104,.2);border-radius:99px;background:#e7ad68;color:#23190f;text-align:center;font-size:.8rem;font-weight:700}
-#foot{max-width:1220px;margin:26px auto 0;padding:0 18px}.ft{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,rgba(231,173,104,.11),rgba(255,255,255,.025));color:var(--ink);text-decoration:none}.fl{width:58px;height:58px;flex:none;border-radius:13px;object-fit:cover}.fx{flex:1;min-width:0}.ft1{font-weight:800}.ft2{margin:3px 0 8px;color:var(--mute);font-size:.78rem}.tgb{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:99px;background:var(--grad);color:#25190e;font-size:.82rem;font-weight:800}.tgb svg{width:17px;height:17px}
+#foot{max-width:1220px;margin:26px auto 0;padding:0 18px}.ft{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,rgba(231,173,104,.11),rgba(255,255,255,.025));color:var(--ink);text-decoration:none}.fl{width:41px;height:41px;flex:none;border-radius:10px;object-fit:cover}.tmdb-logo{width:38px;height:auto;vertical-align:middle;opacity:.88;margin-inline-start:5px}.fx{flex:1;min-width:0}.ft1{font-weight:800}.ft2{margin:3px 0 8px;color:var(--mute);font-size:.78rem}.tgb{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:99px;background:var(--grad);color:#25190e;font-size:.82rem;font-weight:800}.tgb svg{width:17px;height:17px}
 .pface{width:104px;height:104px;flex:none;border-radius:50%;object-fit:cover;background:var(--s2)}.ph-head{display:flex;align-items:center;gap:14px;margin-top:10px}.ppl{margin:6px 0}.rkr.busy{opacity:.55}.rn{width:40px;color:var(--acc);font-weight:800;text-align:center}.rkr img,.rkr .ph{width:48px;height:72px;flex:none;border-radius:8px;object-fit:cover}.rx{flex:1;min-width:0}.rx b{display:block;font-size:.88rem}.rs{color:var(--acc);font-weight:800}
 /* scroll stability: avoid fixed blurred layers, large filters and animated page transforms */
 #top,#nav,.bk,.hb,.sh,.toast{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.hero,.car,.sl,.hs{transform:none;filter:none}@media (min-width:700px){
@@ -221,13 +221,6 @@ a,button{transition:color .18s,background-color .18s,border-color .18s,box-shado
 }
 @media (max-width:420px){main{padding-inline:14px}#top{padding-inline:14px}.car{margin-inline:-14px}.sl{height:440px;min-height:390px}.sc{grid-template-columns:78px minmax(0,1fr);gap:12px;padding:16px 15px 26px}.sc .tp{width:78px}.sc .btn{min-width:0;padding-inline:13px}.hs{margin-inline:-14px;padding-inline:14px;scroll-padding-inline:14px}.hero{margin-inline:-14px}.dh{gap:12px;padding-inline:14px}.dp{width:31vw;max-width:122px}.dt h1{font-size:1.12rem}.facts{gap:7px}.fc{padding:8px 9px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-
-/* TMDB community reviews */
-.reviews{margin:26px 0 18px}.reviews-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}.reviews-title{margin:0!important;font-size:1.08rem!important}.reviews-count{color:var(--mute);font-size:.76rem}.reviews-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}.reviews-tools select{background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:7px 10px;max-width:100%;font-size:.78rem}.reviews-warning{background:rgba(250,160,50,.09);border:1px solid rgba(250,160,50,.18);color:#e8c99e;border-radius:11px;padding:8px 11px;font-size:.75rem;margin:10px 0 14px}.review-card{background:linear-gradient(145deg,rgba(27,34,43,.96),rgba(17,21,28,.98));border:1px solid rgba(130,160,170,.13);border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 8px 24px rgba(0,0,0,.13);animation:reviewIn .24s ease both}.review-author{display:flex;align-items:center;gap:10px;min-width:0}.review-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--s2);border:1px solid var(--line);flex:none}.review-avatar-fallback{display:grid;place-items:center;color:var(--acc);font-weight:800;font-size:1.1rem}.review-author-meta{min-width:0;flex:1}.review-author-meta b{display:block;font-size:.88rem;overflow-wrap:anywhere}.review-date{color:var(--mute);font-size:.7rem}.review-rating{border-radius:9px;padding:4px 8px;background:rgba(250,180,84,.12);color:#ffc36f;font-weight:800;font-size:.78rem;direction:ltr;white-space:nowrap}.review-content{margin:13px 0 9px;color:#d9e0e5;font-size:.87rem;line-height:2;white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext}.review-content p{margin:0 0 10px}.review-content p:last-child{margin-bottom:0}.review-content a{color:var(--acc2,#7fe7e4);text-decoration:underline}.review-content.clamped{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-wrap}.review-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.review-action{color:var(--acc2,#7fe7e4);font-size:.75rem;font-weight:700}.review-source{color:var(--mute);font-size:.72rem;text-decoration:none}.review-source:hover{color:var(--acc)}.review-translation-state{color:var(--mute);font-size:.7rem;margin-inline-start:auto}.review-skeleton{height:142px;border-radius:15px;margin:10px 0;background:linear-gradient(90deg,var(--s1),var(--s2),var(--s1));background-size:200% 100%;animation:reviewShimmer 1.3s linear infinite}.reviews-more{width:100%;margin:12px 0}.reviews-error{background:rgba(239,107,107,.08);border:1px solid rgba(239,107,107,.2);padding:12px;border-radius:12px;text-align:center;color:#efaaaa;font-size:.82rem}.reviews-empty{padding:18px;text-align:center;background:var(--s1);border-radius:14px;color:var(--mute);font-size:.85rem}.reviews-foot{color:var(--mute);font-size:.68rem;text-align:center;margin:10px 0}.reviews-tmdb-logo{width:54px;height:auto;vertical-align:middle;opacity:.88;margin-inline-start:5px}
-@keyframes reviewIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}@keyframes reviewShimmer{to{background-position:-200% 0}}
-@media(min-width:700px){.review-card{padding:17px 19px}.review-content{font-size:.9rem}.reviews-list{display:grid;grid-template-columns:1fr;gap:2px}}
-@media(prefers-reduced-motion:reduce){.review-card,.review-skeleton{animation:none}}
-
 
 /* Cinematic quick preview: pointer hover on desktop + deliberate long-press on touch */
 .pw,.sl{touch-action:auto;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
@@ -921,13 +914,21 @@ function histBox(){
 }
 /* کلید رایگان از omdbapi.com/apikey.aspx را اینجا بگذارید */
 const OMDB_KEY="cbe0fb31";
-function rate(k,name,v,color){const tag=h("i",color?{style:`background:${color};color:#fff`}:{},name),img=h("img",{src:`logos/${k}.png`,alt:name,hidden:true});img.onload=()=>{img.hidden=false;tag.remove()};img.onerror=()=>img.remove();return h("span",{class:"rate r-"+k},tag,img,h("b",{dir:"ltr"},v))}
+const RATE_ORDER=Object.freeze({imdb:0,rt:1,meta:2,tmdb:3});
+function insertRate(el,node,key){
+  const selector=".r-"+key,existing=el.querySelector(":scope > "+selector);
+  if(existing){existing.replaceWith(node);return node}
+  const rank=RATE_ORDER[key]??99;
+  const next=[...el.children].find(child=>{const match=Object.keys(RATE_ORDER).find(k=>child.classList.contains("r-"+k));return match!==undefined&&RATE_ORDER[match]>rank});
+  el.insertBefore(node,next||null);return node;
+}
+function rate(k,name,v,color){const tag=h("i",color?{style:`background:${color};color:#fff`}:{},name),img=h("img",{src:`logos/${k}.png`,alt:name,hidden:true,decoding:"async"});img.onload=()=>{img.hidden=false;tag.remove()};img.onerror=()=>img.remove();return h("span",{class:"rate r-"+k},tag,img,h("b",{dir:"ltr"},v))}
 async function loadScores(id,el){
   let rt="",mc="";
   try{if(OMDB_KEY){const j=await getJSON(`https://www.omdbapi.com/?i=${id}&apikey=${OMDB_KEY}`,1);rt=((j.Ratings||[]).find(r=>r.Source==="Rotten Tomatoes")||{}).Value||"";mc=j.Metascore&&j.Metascore!=="N/A"?j.Metascore:""}}catch{}
   if(!rt||!mc)try{const q=`SELECT ?by ?s WHERE{?f wdt:P345 "${id}";p:P444 ?st.?st ps:P444 ?s;pq:P447 ?by.VALUES ?by{wd:Q105584 wd:Q150248}}`,j=await getJSON("https://query.wikidata.org/sparql?format=json&query="+encodeURIComponent(q),1);
     for(const b of j.results.bindings){const v=b.s.value;if(b.by.value.endsWith("Q105584")){if(!rt&&v.includes("%"))rt=v}else if(!mc&&/^\d+(\/100)?$/.test(v))mc=v.split("/")[0]}}catch{}
-  el.append(rate("rt","Rotten Tomatoes",rt||"–"),rate("meta","Metacritic",mc||"–",mc&&(mc>=61?"#2e9e5b":mc>=40?"#b88a00":"#c43d3d")));
+  insertRate(el,rate("rt","Rotten Tomatoes",rt||"–"),"rt");insertRate(el,rate("meta","Metacritic",mc||"–",mc&&(mc>=61?"#2e9e5b":mc>=40?"#b88a00":"#c43d3d")),"meta");
 }
 const jget=(k,d)=>{try{return JSON.parse(ls.get(k))||d}catch{return d}};
 let seen=jget("psdl_seen",{}),cont=jget("psdl_cont",{}),curM=null;
@@ -1111,7 +1112,6 @@ async function tmMeta(type,id){
   return{t,meta:{id,name:d.title||d.name,poster:timg(d.poster_path),background:timg(d.backdrop_path,"w1280"),description:d.overview||"",releaseInfo:date.slice(0,4),released:date,imdbRating:d.vote_average?d.vote_average.toFixed(1):"",genres:(d.genres||[]).map(g=>TMDB_GEN[g.id]).filter(Boolean),videos,cast:(cr.cast||[]).slice(0,8).map(c=>c.name),director:(cr.crew||[]).filter(c=>c.job==="Director").map(c=>c.name)}};
 }
 async function openDetail(type,id){
-  if(activeReviewsController)activeReviewsController.abort();
   const tok=++navTok;dlToken++;panelRefs=[];
   if(type==="movie")fetchStreams("movie",id).catch(()=>{});
   showDetail();const d=$("detail");d.hidden=false;d.replaceChildren(backBtn(),h("p",{class:"sub mid",role:"status",style:"padding-top:80px"},"در حال بارگذاری…"));scrollTo(0,0);
@@ -1152,7 +1152,7 @@ async function openDetail(type,id){
       if(!t){note.hidden=false;note.textContent="در حال ترجمه به فارسی…";try{t=await translateFa(en);ls.set("psdl_tr_"+id,t)}catch{note.textContent="ترجمه خودکار انجام نشد؛ متن اصلی نمایش داده می‌شود.";return}}
       if(tok===navTok&&!fa)applyFa(t)};
     /* facts grid, people, videos, recommendations, collection */
-    const factsBox=h("div",{class:"facts"}),castBox=h("div"),reviewsSlot=h("div"),vidBox=h("div"),recBox=h("div"),colBox=h("div");
+    const factsBox=h("div",{class:"facts"}),castBox=h("div"),vidBox=h("div"),recBox=h("div"),colBox=h("div");
     const aw=meta.awards&&meta.awards!=="N/A"?meta.awards:"",awCell=h("b",{dir:"auto"},aw);
     if(aw)(async()=>{try{let t=ls.get("psdl_aw_"+id);if(!t){t=await translateFa(aw);ls.set("psdl_aw_"+id,t)}awCell.textContent=t}catch{}})();
     const renderFacts=()=>{
@@ -1186,7 +1186,7 @@ async function openDetail(type,id){
       dl.replaceChildren(chips,list,bulk);show(first);
     };
     [...acts.children].forEach(x=>x.setAttribute("aria-label",x.textContent));
-    const over=h("div",{},meta.genres&&meta.genres.length?h("div",{class:"chips wrap"},meta.genres.map(g=>h("a",{class:"chip",href:"#search",onclick:()=>{window._ps={genre:g,cat:type==="movie"?"movie":"series"}}},gname(g)))):null,stBox,siteNotice,colBox,factsBox,castBox,reviewsSlot,vidBox,recBox);
+    const over=h("div",{},meta.genres&&meta.genres.length?h("div",{class:"chips wrap"},meta.genres.map(g=>h("a",{class:"chip",href:"#search",onclick:()=>{window._ps={genre:g,cat:type==="movie"?"movie":"series"}}},gname(g)))):null,stBox,siteNotice,colBox,factsBox,castBox,vidBox,recBox);
     const down=h("div",{hidden:true},dl),tabs=h("div",{class:"tabs2",role:"tablist"});
     const pick=i=>{over.hidden=i!==0;down.hidden=i!==1;[...tabs.children].forEach((t,k)=>{t.classList.toggle("on",k===i);t.setAttribute("aria-selected",String(k===i))})};
     ["معرفی",type==="movie"?"دانلود":"قسمت‌ها"].forEach((t,i)=>tabs.append(h("button",{type:"button",role:"tab",onclick:()=>pick(i)},t)));
@@ -1199,13 +1199,12 @@ async function openDetail(type,id){
     (async()=>{
       try{
         const tid=await tmFindId(id,type);if(tok!==navTok)return;if(!tid)throw new Error("notfound");
-        mountReviews(reviewsSlot,type,tid,tok);
         const mt=type==="movie"?"movie":"tv";
         tmd=await tm(`/${mt}/${tid}`,{append_to_response:mt==="movie"?"credits,videos,recommendations,release_dates,translations":"aggregate_credits,videos,recommendations,content_ratings,translations",include_video_language:"en,null"},36e5);
         if(tok!==navTok)return;
         const wasUp=state.upcoming;state=statusOf(type,meta,tmd,ep);stRows.replaceChildren();renderStatus();renderFacts();
         if(tmd.backdrop_path)bgA.style.backgroundImage=`url("${timg(tmd.backdrop_path,"w1280")}")`;
-        const cert=certOf(type,tmd);if(cert)mtEl.append(h("span",{class:"pill"},"رده سنی "+cert));if(tmd&&tmd.vote_average&&!rates.querySelector(".r-tmdb"))rates.append(rate("tmdb","TMDB",tmd.vote_average.toFixed(1)));
+        const cert=certOf(type,tmd);if(cert)mtEl.append(h("span",{class:"pill"},"رده سنی "+cert));if(tmd&&tmd.vote_average&&!rates.querySelector(".r-tmdb"))insertRate(rates,rate("tmdb","TMDB",tmd.vote_average.toFixed(1)),"tmdb");
         if(tmd.belongs_to_collection)colBox.replaceChildren(h("div",{class:"chips"},h("a",{class:"chip",href:"#l/col/"+tmd.belongs_to_collection.id},"مجموعه: "+tmd.belongs_to_collection.name)));
         if(!en&&tmd.overview){en=tmd.overview;desc.textContent=en}
         const faT=((tmd.translations||{}).translations||[]).find(t=>t.iso_639_1==="fa"),faOv=faT&&faT.data&&faT.data.overview;
@@ -1221,7 +1220,7 @@ async function openDetail(type,id){
         const recs=((tmd.recommendations||{}).results||[]).map(x=>tmItem(x,mt)).filter(m=>m&&m.name).slice(0,18);
         if(recs.length)recBox.replaceChildren(h("h2",{},"مشابه و پیشنهادی"),h("div",{class:"hs"},recs.map(r=>mkCard(r))));
         if(state.upcoming!==wasUp)buildDl();
-      }catch{if(tok===navTok){startTranslate();if(!reviewsSlot.firstChild)reviewsSlot.replaceChildren(h("div",{class:"reviews-error"},"شناسه TMDB این عنوان برای دریافت نقدها پیدا نشد یا سرویس TMDB موقتاً پاسخ نداد.",h("div",{style:"margin-top:8px"},h("button",{type:"button",class:"btn alt",onclick:()=>tmFindId(id,type).then(tid=>{if(tid&&tok===navTok)mountReviews(reviewsSlot,type,tid,tok)}).catch(()=>toast("دریافت شناسه TMDB ناموفق بود."))},"تلاش مجدد"))))}}
+      }catch{if(tok===navTok)startTranslate()}
     })();
   }catch(err){
     console.error("detail render failed",err);
@@ -1232,107 +1231,9 @@ function soonCard(num,title,rel){
   return h("div",{class:"ep soon"},h("div",{class:"eh static"},h("span",{class:"en"},FD(num)),h("span",{class:"et"},h("span",{class:"etn",dir:"auto"},title),h("span",{class:"es"},`به‌زودی · ${fdate(String(rel).slice(0,10))} (${cdText(daysUntil(rel))})`))));
 }
 
-/* ---------- TMDB user reviews + local Persian translation (shared Google Translate helper) ---------- */
-let activeReviewsController=null;
-const reviewPageInflight=new Map(),reviewTranslationInflight=new Map();
-const REVIEW_PAGE_TTL=12*60*60*1000;
-const reviewHash=str=>{let x=2166136261;for(let i=0;i<str.length;i++){x^=str.charCodeAt(i);x=Math.imul(x,16777619)}return(x>>>0).toString(36)};
-const reviewCacheKey=(type,tid,page)=>`psdl_reviews_${type}_${tid}_${page}`;
-const reviewTranslationKey=r=>{const identity=String(r.id||reviewHash(String(r.author||'')+'|'+String(r.created_at||'')));const source=String(r.url||'');const signature=[identity,source,String(r.updated_at||r.created_at||''),String(r.content||'')].join('|');return `psdl_review_fa_v2_${reviewHash(identity)}_${reviewHash(signature)}`};
-function readReviewPage(type,tid,page){try{const x=JSON.parse(ls.get(reviewCacheKey(type,tid,page))||'null');if(x&&Date.now()-x.t<REVIEW_PAGE_TTL&&x.data&&Array.isArray(x.data.results))return x.data}catch{}return null}
-function writeReviewPage(type,tid,page,data){ls.set(reviewCacheKey(type,tid,page),JSON.stringify({t:Date.now(),data}))}
-function reviewAvatar(path){if(!path)return null;let u=String(path).trim();if(u.startsWith('/https://')||u.startsWith('/http://'))u=u.slice(1);else if(u.startsWith('//'))u='https:'+u;else if(u.startsWith('/'))u=TMIMG+'w185'+u;else if(!/^https?:\/\//i.test(u))u=TMIMG+'w185/'+u;try{const x=new URL(u);if(x.protocol!=='https:'||!['image.tmdb.org','www.gravatar.com','gravatar.com','secure.gravatar.com'].includes(x.hostname))return null;return x.href}catch{return null}}
-function reviewDate(value){if(!value)return'تاریخ نامشخص';const d=new Date(value);if(Number.isNaN(d.getTime()))return'تاریخ نامشخص';try{return new Intl.DateTimeFormat('fa-IR',{year:'numeric',month:'long',day:'numeric'}).format(d)}catch{return d.toLocaleDateString()}}
-function reviewIsPersian(text){return /[پچژگکی]/.test(String(text||''))}
-function reviewFragment(value){
-  const text=String(value||'');
-  if(!/<\/?(?:p|br|strong|b|em|i|u|blockquote|ul|ol|li|a)\b/i.test(text))return document.createTextNode(text);
-  const parsed=new DOMParser().parseFromString(`<body>${text}</body>`,'text/html'),allowed=new Set(['P','BR','STRONG','B','EM','I','U','BLOCKQUOTE','UL','OL','LI','A']);
-  const clone=node=>{if(node.nodeType===Node.TEXT_NODE)return document.createTextNode(node.nodeValue||'');if(node.nodeType!==Node.ELEMENT_NODE)return document.createDocumentFragment();const tag=node.tagName.toUpperCase();if(!allowed.has(tag)){const f=document.createDocumentFragment();node.childNodes.forEach(c=>f.append(clone(c)));return f}const el=document.createElement(tag.toLowerCase());if(tag==='A'){try{const u=new URL(node.getAttribute('href')||'');if(['http:','https:'].includes(u.protocol)){el.href=u.href;el.target='_blank';el.rel='noopener noreferrer'}}catch{}}node.childNodes.forEach(c=>el.append(clone(c)));return el};
-  const f=document.createDocumentFragment();parsed.body.childNodes.forEach(n=>f.append(clone(n)));return f;
-}
-async function fetchReviewPage(type,tid,page,signal){
-  const key=type+':'+tid+':'+page;if(reviewPageInflight.has(key))return reviewPageInflight.get(key);
-  const promise=(async()=>{
-    const cached=readReviewPage(type,tid,page);if(cached)return cached;
-    const q=new URLSearchParams({type:type==='movie'?'movie':'tv',id:String(tid),page:String(page)});
-    // TMDB credentials stay in the Cloudflare Worker secret; language is omitted to retain original user-authored reviews.
-    const response=await fetch(`/api/tmdb-reviews?${q}`,{signal,headers:{accept:'application/json'}});
-    if(!response.ok)throw new Error(`TMDB ${response.status}`);const data=await response.json();
-    if(!Array.isArray(data.results)||!Number.isFinite(Number(data.total_pages)))throw new Error('پاسخ نقدهای TMDB معتبر نیست');
-    writeReviewPage(type,tid,page,data);return data;
-  })().finally(()=>reviewPageInflight.delete(key));reviewPageInflight.set(key,promise);return promise;
-}
-async function translateReviewFa(review){
-  const content=String(review.content||'');if(!content.trim()||reviewIsPersian(content))return{translation:content,alreadyFa:true};
-  const key=reviewTranslationKey(review);
-  // Translation is stored locally per review; no server key, KV, or external database is used.
-  try{const c=JSON.parse(ls.get(key)||'null');if(c&&c.v===2&&typeof c.text==='string'&&c.text.trim())return{translation:c.text,cached:true}}catch{}
-  if(reviewTranslationInflight.has(key))return reviewTranslationInflight.get(key);
-  const promise=(async()=>{
-    // Reuse the exact translator already used for biographies and other Persian metadata.
-    const translation=await translateFa(content,"auto");
-    if(typeof translation!=='string'||!translation.trim())throw new Error('empty translation');
-    ls.set(key,JSON.stringify({v:2,text:translation,at:Date.now()}));
-    return{translation};
-  })().finally(()=>reviewTranslationInflight.delete(key));reviewTranslationInflight.set(key,promise);return promise;
-}
-function reviewCard(review,observer,signal){
-  const details=review.author_details||{},name=String(details.name||details.username||review.author||'کاربر TMDB'),username=String(details.username||''),avatarUrl=reviewAvatar(details.avatar_path),avatar=avatarUrl?h('img',{class:'review-avatar',src:avatarUrl,alt:'',loading:'lazy',decoding:'async',referrerpolicy:'no-referrer',onerror:e=>{const f=h('div',{class:'review-avatar review-avatar-fallback'},(name.trim()[0]||'؟'));e.currentTarget.replaceWith(f)}}):h('div',{class:'review-avatar review-avatar-fallback'},name.trim()[0]||'؟');
-  const rating=details.rating!==null&&details.rating!==undefined&&details.rating!==''&&Number.isFinite(Number(details.rating))?h('span',{class:'review-rating','aria-label':'امتیاز '+details.rating+' از ۱۰'},'★ '+FD(Number(details.rating).toFixed(1))+' / ۱۰'):null;
-  const content=h('div',{class:'review-content clamped',dir:'rtl','data-review-content':'1'},'در حال آماده‌سازی متن نقد…');
-  const expand=h('button',{type:'button',class:'review-action',hidden:true,'aria-expanded':'false',onclick:()=>{const open=content.classList.toggle('clamped');expand.textContent=open?'ادامه نقد':'جمع کردن نقد';expand.setAttribute('aria-expanded',String(!open))}},'ادامه نقد');
-  const language=h('button',{type:'button',class:'review-action',hidden:true},'مشاهده متن اصلی');
-  const sourceUrl=(()=>{try{const u=new URL(review.url);return u.protocol==='https:'&&['themoviedb.org','www.themoviedb.org'].includes(u.hostname)?u.href:null}catch{return null}})();
-  const source=sourceUrl?h('a',{class:'review-source',href:sourceUrl,target:'_blank',rel:'noopener noreferrer'},'مشاهده نقد اصلی در TMDB ↗'):null;
-  const state=h('span',{class:'review-translation-state','aria-live':'polite'},'ترجمه فارسی در صف بارگذاری');
-  const created=reviewDate(review.created_at),edited=review.updated_at&&review.created_at&&new Date(review.updated_at).getTime()>new Date(review.created_at).getTime()+60000?` · ویرایش: ${reviewDate(review.updated_at)}`:'';
-  const card=h('article',{class:'review-card'},h('div',{class:'review-author'},avatar,h('div',{class:'review-author-meta'},h('b',{dir:'auto'},name),username&&username!==name?h('span',{class:'review-date',dir:'ltr'},'@'+username):null,h('span',{class:'review-date'},created+edited)),rating),content,h('div',{class:'review-actions'},expand,language,source,state));
-  let original=String(review.content||''),translated=null,showOriginal=false,expanded=false;
-  const setText=(text,dir)=>{content.replaceChildren(reviewFragment(text));content.dir=dir;content.classList.toggle('clamped',!expanded);expand.hidden=text.length<420;expand.textContent=expanded?'جمع کردن نقد':'ادامه نقد';expand.setAttribute('aria-expanded',String(expanded));};
-  expand.onclick=()=>{expanded=!expanded;setText(showOriginal?original:(translated||original),showOriginal?'auto':'rtl')};
-  language.onclick=()=>{showOriginal=!showOriginal;setText(showOriginal?original:(translated||original),showOriginal?'auto':'rtl');language.textContent=showOriginal?'مشاهده ترجمه فارسی':'مشاهده متن اصلی'};
-  const translate=async()=>{
-    if(card.dataset.translated==='1')return;card.dataset.translated='1';
-    if(reviewIsPersian(original)){translated=original;setText(original,'rtl');state.textContent='متن اصلی فارسی است';return}
-    state.textContent='در حال ترجمه فارسی…';
-    try{const result=await translateReviewFa(review);translated=result.translation;setText(translated,'rtl');language.hidden=false;language.textContent='مشاهده متن اصلی';state.textContent='ترجمه فارسی';}
-    catch{translated=null;setText(original,'auto');language.hidden=true;state.textContent='ترجمه فارسی موقتا در دسترس نیست؛ متن اصلی نمایش داده می‌شود.'}
-  };
-  card._translate=translate;if(observer)observer.observe(card);else translate();return card;
-}
-function mountReviews(slot,type,tid,tok){
-  if(activeReviewsController)activeReviewsController.abort();const controller=new AbortController();activeReviewsController=controller;
-  const root=h('section',{class:'reviews','aria-label':'نقد و بررسی کاربران TMDB'}),list=h('div',{class:'reviews-list'}),summary=h('span',{class:'reviews-count'},'در حال دریافت آمار نقدها…'),ratingSummary=h('span',{class:'reviews-count'},''),loaded=h('span',{class:'reviews-count'},'۰ نقد بارگذاری شده'),sort=h('select',{'aria-label':'مرتب‌سازی نقدها'},h('option',{value:'newest'},'جدیدترین نظرات'),h('option',{value:'oldest'},'قدیمی‌ترین نظرات'),h('option',{value:'highest'},'بالاترین امتیاز'),h('option',{value:'lowest'},'پایین‌ترین امتیاز')),more=h('button',{type:'button',class:'btn alt reviews-more',hidden:true},'نمایش نظرات بیشتر'),status=h('div',{class:'sub mid',role:'status','aria-live':'polite'});
-  const header=h('div',{class:'reviews-head'},h('div',{},h('h2',{class:'reviews-title'},'نقد و بررسی کاربران'),summary,ratingSummary),h('span',{class:'reviews-count'},'منبع: TMDB'));
-  const warning=h('div',{class:'reviews-warning'},'⚠ برخی از نقدها ممکن است حاوی اسپویل داستان باشند.');
-  root.append(header,h('div',{class:'reviews-tools'},loaded,h('span',{class:'reviews-count'},'مرتب‌سازی:'),sort),warning,status,list,more,h('div',{class:'reviews-foot'},'مرتب‌سازی فقط روی نقدهای بارگذاری‌شده اعمال می‌شود. نقدها عیناً از TMDB دریافت می‌شوند؛ ترجمه فارسی ماشینی است و متن اصلی همیشه قابل مشاهده است.'));
-  slot.replaceChildren(root);
-  let page=1,totalPages=1,totalResults=0,loadedPages=new Set(),items=[],ids=new Set(),loading=false,failedPage=null,observer=null;
-  if('IntersectionObserver'in window)observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){observer.unobserve(e.target);e.target._translate?.()}}),{rootMargin:'180px 0px'});
-  const updateCount=()=>{summary.textContent=`${FD(totalResults)} نقد در TMDB`;loaded.textContent=`${FD(items.length)} نقد بارگذاری شده`;};
-  const sortItems=()=>{const mode=sort.value;return items.slice().sort((a,b)=>{if(mode==='newest'||mode==='oldest'){const d=(Date.parse(a.created_at)||0)-(Date.parse(b.created_at)||0);return mode==='newest'?-d:d}const av=a.author_details&&Number(a.author_details.rating),bv=b.author_details&&Number(b.author_details.rating),aa=Number.isFinite(av)?av:null,bb=Number.isFinite(bv)?bv:null;if(aa===null&&bb===null)return 0;if(aa===null)return 1;if(bb===null)return-1;return mode==='highest'?bb-aa:aa-bb})};
-  const render=()=>{const ordered=sortItems();list.replaceChildren(...ordered.map(r=>reviewCard(r,observer,controller.signal)));};
-  const load=async(n,initial=false)=>{
-    if(loading||loadedPages.has(n)||controller.signal.aborted||tok!==navTok)return;loading=true;failedPage=null;more.disabled=true;more.textContent='در حال دریافت…';
-    if(initial){status.replaceChildren(h('div',{class:'review-skeleton'}),h('div',{class:'review-skeleton'}));}
-    else status.textContent='';
-    try{
-      const data=await fetchReviewPage(type,tid,n,controller.signal);if(controller.signal.aborted||tok!==navTok)return;
-      totalResults=Number(data.total_results)||0;totalPages=Number(data.total_pages)||1;page=Number(data.page)||n;loadedPages.add(n);
-      (data.results||[]).forEach(r=>{const k=String(r.id||r.url||reviewHash(String(r.author||'')+'|'+String(r.content||'')));if(!ids.has(k)){ids.add(k);items.push(r)}});
-      updateCount();status.replaceChildren();if(!items.length&&n===1){list.replaceChildren(h('div',{class:'reviews-empty'},'هنوز نقدی برای این عنوان ثبت نشده است.'));more.hidden=true;return}
-      render();more.hidden=page>=totalPages;more.disabled=false;more.textContent='نمایش نظرات بیشتر';
-    }catch(err){if(controller.signal.aborted||tok!==navTok)return;failedPage=n;status.replaceChildren(h('div',{class:'reviews-error'},'دریافت نقدها از TMDB با مشکل روبه‌رو شد. اتصال را بررسی کنید و دوباره تلاش کنید.',h('div',{style:'margin-top:8px'},h('button',{type:'button',class:'btn alt',onclick:()=>load(n,n===1)},'تلاش مجدد'))));more.hidden=true;}
-    finally{loading=false;if(!controller.signal.aborted){more.disabled=false;if(!failedPage&&page<totalPages){more.hidden=false;more.textContent='نمایش نظرات بیشتر'}}}
-  };
-  more.onclick=()=>load(page+1,false);sort.onchange=()=>{render();status.textContent=`مرتب‌سازی بر اساس ${sort.options[sort.selectedIndex].text}؛ فقط روی ${FD(items.length)} نقد بارگذاری‌شده اعمال شده است.`};
-  load(1,true);
-  return root;
-}
-
-
 /* ---------- quick cinematic title preview (shared by poster cards, carousels and mini-cards) ---------- */
+const hashText=str=>{let x=2166136261;for(let i=0;i<str.length;i++){x^=str.charCodeAt(i);x=Math.imul(x,16777619)}return(x>>>0).toString(36)};
+const containsPersian=text=>/[پچژگکی]/.test(String(text||''));
 const previewCache=new Map();let previewLayer=null,previewCloseTimer=0,previewHoverTimer=0,previewPress=null,previewTapBlock=null,previewSequence=0,previewKeyHandler=null;
 function previewHost(target){
   if(!(target instanceof Element))return null;
@@ -1393,8 +1294,8 @@ function openPreview(m,host,mode){
     body.append(overview,...kids(tags),people,h('div',{class:'pv-foot'},full,dismiss));
     card.replaceChildren(hero,body);
     // Softly translate TMDB's English synopsis with the same existing free translator.
-    if(data.overview&&!reviewIsPersian(data.overview)){
-      const cacheKey='psdl_preview_fa_'+reviewHash(String(data.tid)+'|'+data.overview);
+    if(data.overview&&!containsPersian(data.overview)){
+      const cacheKey='psdl_preview_fa_'+hashText(String(data.tid)+'|'+data.overview);
       let cached=ls.get(cacheKey);
       if(cached){overview.textContent=cached;overview.dir='rtl'}
       else translateFa(data.overview).then(t=>{if(previewLayer===layer&&overview.isConnected&&t){overview.textContent=t;overview.dir='rtl';ls.set(cacheKey,t)}}).catch(()=>{});
@@ -1440,7 +1341,7 @@ function renderTmdbOnly(kind,tid,tmd,tok){
   const meta={name,poster:timg(tmd.poster_path),background:timg(tmd.backdrop_path,"w1280"),description:tmd.overview||"",releaseInfo:String(date||"").slice(0,4),released:date||"",imdbRating:tmd.vote_average?Number(tmd.vote_average).toFixed(1):"",genres:(tmd.genres||[]).map(g=>TMDB_GEN[g.id]).filter(Boolean),videos:[]};
   const bgA=h("div",{class:"hbg","aria-hidden":"true"}),hero=h("div",{class:"hero"},bgA,backBtn(),h("div",{class:"dh"},meta.poster&&h("img",{class:"dp",src:meta.poster,alt:"",decoding:"async",referrerpolicy:"no-referrer"}),h("div",{class:"dt"},h("h1",{dir:"auto"},name),h("div",{class:"mt"},meta.releaseInfo&&h("span",{class:"pill"},FD(meta.releaseInfo)),h("span",{class:"pill"},type==="movie"?"فیلم":"سریال")))));
   if(meta.background)bgA.style.backgroundImage=`url("${meta.background}")`;
-  const rates=h("div",{class:"rates"});if(meta.imdbRating)rates.append(rate("tmdb","TMDB",meta.imdbRating));
+  const rates=h("div",{class:"rates"});if(meta.imdbRating)insertRate(rates,rate("tmdb","TMDB",meta.imdbRating),"tmdb");
   const state=statusOf(type,meta,tmd,epStats(meta)),stBox=h("div",{class:"st"});
   stBox.replaceChildren(...kids(state.chip&&h("div",{class:"st-h"},h("span",{class:"chipst "+state.tone},state.chip),state.upcoming&&state.date&&h("span",{class:"cdp"},cdText(daysUntil(state.date)))),...state.lines.map(([k,v])=>kv(k,v))));
   stBox.hidden=!stBox.children.length;
@@ -1449,7 +1350,7 @@ function renderTmdbOnly(kind,tid,tmd,tok){
   const facts=h("div",{class:"facts"}),cert=certOf(type,tmd),runtime=tmd.runtime?`${FD(tmd.runtime)} دقیقه`:tmd.episode_run_time&&tmd.episode_run_time[0]?`${FD(tmd.episode_run_time[0])} دقیقه (هر قسمت)`:"";
   const cells=[["تاریخ انتشار",date?fdate(date):""],["رده سنی",cert],["مدت",runtime],["کشور",(tmd.production_countries||[]).map(x=>CTR[x.name]||x.name).join("، ")],[type==="movie"?"استودیو":"سازندگان",(type==="movie"?(tmd.production_companies||[]):(tmd.created_by||[])).slice(0,3).map(x=>x.name).join("، ")]].filter(x=>x[1]);
   facts.replaceChildren(...cells.map(([k,v])=>h("div",{class:"fc"},h("span",{},k),h("b",{dir:"auto"},v))));
-  const crew=type==="movie"?((tmd.credits||{}).crew||[]).filter(x=>x.job==="Director"):(tmd.created_by||[]),people=type==="movie"?((tmd.credits||{}).cast||[]):((tmd.aggregate_credits||{}).cast||[]),castBox=h("div"),reviewsSlot=h("div");
+  const crew=type==="movie"?((tmd.credits||{}).crew||[]).filter(x=>x.job==="Director"):(tmd.created_by||[]),people=type==="movie"?((tmd.credits||{}).cast||[]):((tmd.aggregate_credits||{}).cast||[]),castBox=h("div");
   const pc=c=>h("a",{class:"pp",href:c.id?"#p/"+c.id:"#home"},c.profile_path?h("img",{src:timg(c.profile_path,"w185"),alt:"",loading:"lazy",decoding:"async",referrerpolicy:"no-referrer"}):h("div",{class:"pf"}),h("b",{dir:"auto"},c.name),h("span",{dir:"auto"},c.character||(c.roles&&c.roles[0]&&c.roles[0].character)||""));
   castBox.replaceChildren(...kids(crew.length&&h("div",{class:"castGroup"},h("h2",{},type==="movie"?"کارگردان":"سازندگان"),h("div",{class:"hs cast"},crew.slice(0,5).map(pc))),people.length&&h("div",{class:"castGroup"},h("h2",{},"بازیگران"),h("div",{class:"hs cast"},people.slice(0,18).map(pc)))));
   const vids=((tmd.videos||{}).results||[]).filter(v=>v.site==="YouTube"&&/^[\w-]{5,20}$/.test(v.key||"")).sort((a,b)=>(a.type==="Trailer"?0:1)-(b.type==="Trailer"?0:1)||(b.official?1:0)-(a.official?1:0)).slice(0,10),vidBox=h("div");
@@ -1458,14 +1359,13 @@ function renderTmdbOnly(kind,tid,tmd,tok){
   if(recs.length)recBox.replaceChildren(h("h2",{},"مشابه و پیشنهادی"),h("div",{class:"hs"},recs.map(m=>mkCard(m))));
   const noticeText=state.upcoming?"این عنوان هنوز منتشر نشده است و نسخه دانلودی برای آن در سایت قرار نگرفته است.":"این عنوان هنوز در سایت آپلود نشده است.";
   const notice=h("div",{class:"soonbox",role:"status"},h("b",{},state.upcoming?"هنوز منتشر نشده":"نسخه دانلودی موجود نیست"),h("span",{class:"es"},noticeText));
-  const over=h("div",{},meta.genres.length&&h("div",{class:"chips wrap"},meta.genres.map(g=>h("span",{class:"chip"},gname(g)))),stBox,desc,facts,castBox,reviewsSlot,vidBox,recBox);
+  const over=h("div",{},meta.genres.length&&h("div",{class:"chips wrap"},meta.genres.map(g=>h("span",{class:"chip"},gname(g)))),stBox,desc,facts,castBox,vidBox,recBox);
   const down=h("div",{hidden:true},notice),tabs=h("div",{class:"tabs2",role:"tablist"});
   const pick=i=>{over.hidden=i!==0;down.hidden=i!==1;[...tabs.children].forEach((b,k)=>{b.classList.toggle("on",k===i);b.setAttribute("aria-selected",String(k===i))})};
   ["معرفی","دانلود"].forEach((label,i)=>tabs.append(h("button",{type:"button",role:"tab",onclick:()=>pick(i)},label)));pick(0);
-  $("detail").replaceChildren(hero,rates,acts,tabs,over,down);mountReviews(reviewsSlot,type,tid,tok);document.title=name+" – SimorghMovie";
+  $("detail").replaceChildren(hero,rates,acts,tabs,over,down);document.title=name+" – SimorghMovie";
 }
 async function openTmdbRef(kind,tid){
-  if(activeReviewsController)activeReviewsController.abort();
   const tok=++navTok;showDetail();const d=$("detail");d.hidden=false;
   d.replaceChildren(backBtn(),h("p",{class:"sub mid",role:"status",style:"padding-top:80px"},"در حال بارگذاری…"));scrollTo(0,0);
   if(!tmOn()){d.replaceChildren(backBtn(),h("div",{style:"padding-top:80px"},h("p",{class:"sub mid"},"برای باز کردن این عنوان کلید TMDB لازم است.")));return}
@@ -1488,7 +1388,7 @@ const tgIcon=icon("M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 1
 $("foot").append(h("a",{class:"ft",href:"https://t.me/SimorghMovie",target:"_blank",rel:"noopener noreferrer","aria-label":"کانال تلگرام SimorghMovie"},
   h("img",{class:"fl",src:"icon-192.png",alt:"SimorghMovie"}),
   h("div",{class:"fx"},h("div",{class:"ft1"},"با عشق به دنیای سینما 🎬"),h("div",{class:"ft2"},"عضویت در کانال تلگرام"),h("span",{class:"tgb"},tgIcon,h("bdi",{dir:"ltr"},"@SimorghMovie")))));
-$("foot").append(h("div",{class:"tmdb-credit",style:"text-align:center;color:var(--mute);font-size:.68rem;padding:10px 12px 18px"},h("img",{src:"logos/tmdb.png",class:"reviews-tmdb-logo",alt:"TMDB"}),"This product uses the TMDB API but is not endorsed or certified by TMDB.",h("br"),h("a",{href:"https://www.themoviedb.org",target:"_blank",rel:"noopener noreferrer"},"The Movie Database")));
+$("foot").append(h("div",{class:"tmdb-credit",style:"text-align:center;color:var(--mute);font-size:.68rem;padding:10px 12px 18px"},h("img",{src:"logos/tmdb.png",class:"tmdb-logo",alt:"TMDB"}),"This product uses the TMDB API but is not endorsed or certified by TMDB.",h("br"),h("a",{href:"https://www.themoviedb.org",target:"_blank",rel:"noopener noreferrer"},"The Movie Database")));
 const BUILD={ps:pagePs,home:pageHome,movies:(r,s)=>pageBrowse(r,{types:["movie"],title:"فیلم‌ها"},s),series:(r,s)=>pageBrowse(r,{types:["series"],title:"سریال‌ها"},s),
  anime:(r,s)=>pageBrowse(r,{types:["series","movie"],genre:"Animation",title:"انیمیشن و انیمه",note:"کاتالوگ منبع برای انیمه دسته جدا ندارد؛ همه انیمیشن‌ها، از جمله انیمه، اینجا هستند."},s),
  lib:pageLib,search:pageSearch,person:pagePerson};
@@ -1508,7 +1408,6 @@ function route(){
   const hs=location.hash.slice(1);
   const d=hs.match(/^(?:(movie|series)\/)?(tt\d+)$/);if(d){openDetail(d[1]||null,d[2]);return}
   const tmr=hs.match(/^([mt])\/(\d+)$/);if(tmr){openTmdbRef(tmr[1]==="m"?"movie":"tv",tmr[2]);return}
-  if(activeReviewsController)activeReviewsController.abort();
   navTok++;
   const pr=hs.match(/^p\/(\d+)$/);if(pr){showPage("ptm",pr[1]);return}
   const lr=hs.match(/^l\/(\w+(?:\/\d+)?)$/);if(lr){showPage("list",lr[1]);return}

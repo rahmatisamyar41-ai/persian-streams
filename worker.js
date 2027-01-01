@@ -37,40 +37,11 @@ async function handleTmdb(request, env) {
   return result;
 }
 
-async function handleReviews(request, env) {
-  if (request.method !== "GET") return json({ error: "method_not_allowed" }, 405, { allow: "GET" });
-  const url = new URL(request.url);
-  const type = url.searchParams.get("type");
-  const id = url.searchParams.get("id");
-  const page = Number(url.searchParams.get("page") || 1);
-  if (!["movie", "tv"].includes(type) || !/^\d{1,12}$/.test(id || "") || !Number.isInteger(page) || page < 1 || page > 1000) return json({ error: "invalid_parameters" }, 400);
-  if (!env.TMDB_API_READ_TOKEN && !env.TMDB_API_KEY) return json({ error: "tmdb_not_configured" }, 503);
-  const cacheKey = new Request(`${url.origin}/__tmdb_reviews_cache/${type}/${id}/${page}`);
-  const cache = caches.default;
-  const cached = await cache.match(cacheKey);
-  if (cached) return cached;
-  // Reviews are user-authored: do not send a language filter.
-  const upstreamUrl = new URL(`https://api.themoviedb.org/3/${type}/${id}/reviews`);
-  upstreamUrl.searchParams.set("page", String(page));
-  if (env.TMDB_API_KEY) upstreamUrl.searchParams.set("api_key", env.TMDB_API_KEY);
-  const headers = { accept: "application/json" };
-  if (env.TMDB_API_READ_TOKEN) headers.authorization = `Bearer ${env.TMDB_API_READ_TOKEN}`;
-  let response;
-  try { response = await fetch(upstreamUrl, { headers }); }
-  catch { return json({ error: "tmdb_unavailable" }, 502); }
-  if (!response.ok) return json({ error: "tmdb_error", status: response.status }, response.status === 404 ? 404 : 502);
-  const data = await response.json().catch(() => null);
-  if (!data || !Array.isArray(data.results) || !Number.isFinite(Number(data.total_pages))) return json({ error: "invalid_tmdb_response" }, 502);
-  const result = json(data, 200, { "cache-control": "public, max-age=900", "access-control-allow-origin": url.origin });
-  await cache.put(cacheKey, result.clone()).catch(() => {});
-  return result;
-}
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/tmdb") return handleTmdb(request, env);
-    if (url.pathname === "/api/tmdb-reviews") return handleReviews(request, env);
     return env.ASSETS.fetch(request);
   }
 };
